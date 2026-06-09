@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login e Cadastro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card" id="cadastroArea">
+      <h1>Criar conta</h1>
+      <p>Cadastre-se para acessar sua lista de compras.</p>
+
+      <form id="cadastroForm">
+        <div class="input-group">
+          <label for="cadastroUsuario">Usuário</label>
+          <input type="text" id="cadastroUsuario" placeholder="Crie um usuário" autocomplete="username" required />
+        </div>
+
+        <div class="input-group">
+          <label for="cadastroSenha">Senha</label>
+          <input type="password" id="cadastroSenha" placeholder="Crie uma senha" autocomplete="new-password" required />
+        </div>
+
+        <div class="input-group">
+          <label for="confirmarSenha">Confirmar senha</label>
+          <input type="password" id="confirmarSenha" placeholder="Repita a senha" autocomplete="new-password" required />
+        </div>
+
+        <button type="submit">Criar conta</button>
+        <p class="mensagem" id="mensagemCadastro"></p>
+      </form>
+
+      <button type="button" class="trocar" id="irParaLogin">Já tenho conta</button>
+    </section>
+
+    <section class="card escondido" id="loginArea">
+      <h1>Entrar</h1>
+      <p>Faça login para acessar sua lista de compras.</p>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <label for="loginUsuario">Usuário</label>
+          <input type="text" id="loginUsuario" placeholder="Digite seu usuário" autocomplete="username" required />
+        </div>
+
+        <div class="input-group">
+          <label for="loginSenha">Senha</label>
+          <input type="password" id="loginSenha" placeholder="Digite sua senha" autocomplete="current-password" required />
+        </div>
+
+        <label class="remember">
+          <input type="checkbox" id="lembrar" />
+          Lembrar usuário
+        </label>
+
+        <button type="submit">Entrar</button>
+        <p class="mensagem" id="mensagemLogin"></p>
+      </form>
+
+      <button type="button" class="trocar" id="irParaCadastro">Criar nova conta</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
